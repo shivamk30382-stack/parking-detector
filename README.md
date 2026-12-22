@@ -1,1 +1,1 @@
-parking-detector-shivam.streamlit.app
+http://parking-detector-shivam.streamlit.app/
